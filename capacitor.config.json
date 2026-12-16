@@ -1,0 +1,9 @@
+{
+  "appId": "se.knoppen.vaxthus",
+  "appName": "Knoppens Växthus",
+  "webDir": "www",
+  "backgroundColor": "#aee3f5",
+  "android": {
+    "allowMixedContent": false
+  }
+}
